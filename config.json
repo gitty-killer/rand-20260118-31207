@@ -1,0 +1,13 @@
+{
+  "project_title": "Fitness Session Log",
+  "goal": "Summarize training load and flag low-intensity weeks.",
+  "entity_name": "workout",
+  "amount_label": "minutes",
+  "score_label": "intensity_score",
+  "categories": [
+    "strength",
+    "cardio",
+    "mobility",
+    "recovery"
+  ]
+}

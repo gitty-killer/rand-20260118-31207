@@ -1,0 +1,115 @@
+{
+  "items": [
+    {
+      "id": "workout-01",
+      "name": "workout_01",
+      "category": "strength",
+      "amount": 13,
+      "score": 53,
+      "status": "ok"
+    },
+    {
+      "id": "workout-02",
+      "name": "workout_02",
+      "category": "cardio",
+      "amount": 16,
+      "score": 56,
+      "status": "ok"
+    },
+    {
+      "id": "workout-03",
+      "name": "workout_03",
+      "category": "mobility",
+      "amount": 19,
+      "score": 59,
+      "status": "ok"
+    },
+    {
+      "id": "workout-04",
+      "name": "workout_04",
+      "category": "recovery",
+      "amount": 22,
+      "score": 62,
+      "status": "needs_review"
+    },
+    {
+      "id": "workout-05",
+      "name": "workout_05",
+      "category": "unknown",
+      "amount": 25,
+      "score": 65,
+      "status": "ok"
+    },
+    {
+      "id": "workout-06",
+      "name": "workout_06",
+      "category": "cardio",
+      "amount": 28,
+      "score": 68,
+      "status": "ok"
+    },
+    {
+      "id": "workout-07",
+      "name": "workout_07",
+      "category": "mobility",
+      "amount": 31,
+      "score": 71,
+      "status": "ok"
+    },
+    {
+      "id": "workout-08",
+      "name": "workout_08",
+      "category": "recovery",
+      "amount": 34,
+      "score": 74,
+      "status": "needs_review"
+    },
+    {
+      "id": "workout-09",
+      "name": "workout_09",
+      "category": "strength",
+      "amount": 37,
+      "score": 77,
+      "status": "ok"
+    },
+    {
+      "id": "workout-10",
+      "name": "workout_10",
+      "category": "cardio",
+      "amount": 40,
+      "score": 80,
+      "status": "ok"
+    },
+    {
+      "id": "workout-11",
+      "name": "workout_11",
+      "category": "mobility",
+      "amount": 43,
+      "score": 83,
+      "status": "ok"
+    },
+    {
+      "id": "workout-12",
+      "name": "workout_12",
+      "category": "recovery",
+      "amount": 46,
+      "score": 86,
+      "status": "needs_review"
+    }
+  ],
+  "rules": {
+    "min_amount": 5,
+    "max_amount": 60,
+    "allowed_statuses": [
+      "ok",
+      "needs_review",
+      "blocked"
+    ]
+  },
+  "expected": {
+    "total_amount": 354,
+    "avg_score": 69.5,
+    "top_item": "workout-12",
+    "issue_count": 1
+  }
+}
